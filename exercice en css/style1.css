@@ -1,0 +1,36 @@
+.flex {
+  display: flex;           
+  flex-direction: colomn;
+  gap: 6px;
+  margin: 10px;
+  padding: 18px;
+  width: 100%;
+  box-shadow: 1px 3px 4px rgba(32, 133, 200, 0.3);
+  align-items: center;
+}
+
+.image {
+  width: 100px; 
+  height: auto;  
+  aspect-ratio: 1/1;      
+}
+
+.image img {
+  width: 100px;
+  height: 100px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  aspect-ratio: 1/1;
+}
+
+.contenu {
+  background: blue;
+  flex: 1;                    
+  padding: 12px;
+  color: white;
+}
+
+h2 {
+  font-size: 17px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
